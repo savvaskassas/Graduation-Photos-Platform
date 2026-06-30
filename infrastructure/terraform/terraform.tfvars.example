@@ -1,0 +1,25 @@
+aws_region        = "eu-central-1"
+project_name      = "graduation-photos"
+environment       = "production"
+ec2_instance_type = "t3.small"
+db_instance_class = "db.t3.micro"
+db_name           = "graduation_photos"
+db_username       = "admin"
+db_password       = "CHANGE_ME_STRONG_PASSWORD_HERE"
+jwt_secret        = "CHANGE_ME_GENERATE_RANDOM_SECRET"
+ssh_public_key    = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC... your-public-key-here"
+
+# SSH Access - Restrict to your IP in production
+# Example: allowed_ssh_cidr = ["203.0.113.0/32"]
+allowed_ssh_cidr = ["0.0.0.0/0"]
+
+# CloudFront Public Key for Signed URLs
+# Generate key pair with:
+#   openssl genrsa -out cloudfront-private-key.pem 2048
+#   openssl rsa -pubout -in cloudfront-private-key.pem -out cloudfront-public-key.pem
+# Then paste the contents of cloudfront-public-key.pem below (including BEGIN/END lines)
+cloudfront_public_key = <<-EOT
+-----BEGIN PUBLIC KEY-----
+PASTE_YOUR_PUBLIC_KEY_HERE
+-----END PUBLIC KEY-----
+EOT

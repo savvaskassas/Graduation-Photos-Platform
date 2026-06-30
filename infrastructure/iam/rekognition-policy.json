@@ -1,0 +1,20 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "RekognitionFacePipeline",
+      "Effect": "Allow",
+      "Action": [
+        "rekognition:CreateCollection",
+        "rekognition:DeleteCollection",
+        "rekognition:ListCollections",
+        "rekognition:IndexFaces",
+        "rekognition:DetectFaces",
+        "rekognition:SearchFacesByImage",
+        "rekognition:DeleteFaces",
+        "rekognition:ListFaces"
+      ],
+      "Resource": "*"
+    }
+  ]
+}

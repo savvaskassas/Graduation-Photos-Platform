@@ -1,0 +1,55 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+.terraform.lock.hcl
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Environment files
+.env
+.env.local
+.env.production
+!.env.production.example
+
+# Logs
+*.log
+logs/
+
+# SSH Keys
+*.pem
+*.key
+id_rsa*
+
+# Backup files
+*.backup
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Deployment artifacts
+*.tar.gz
+backend-deploy.tar.gz
+
+# Resource IDs
+infrastructure-ids.txt
+ec2-ip.txt
+rds-endpoint.txt
+cloudfront-domain.txt
+
+# Temporary files
+/tmp/
+temp/
