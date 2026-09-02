@@ -53,3 +53,9 @@ cloudfront-domain.txt
 # Temporary files
 /tmp/
 temp/
+
+# Terraform plan files (BINARY - embed state AND variable values incl. secrets)
+tfplan
+*.tfplan
+tfplan.*
+plan.out

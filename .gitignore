@@ -32,3 +32,23 @@ Thumbs.db
 # Temporary files
 *.tmp
 .temp/
+
+# Local file storage (post-AWS UPLOAD_DIR)
+uploads/
+server/uploads/
+
+# Backup / export artifacts - may contain dumps, PII, secrets
+aws-backup-*/
+*.sql
+*.sql.gz
+
+# Terraform state, plans, vars, keys (never commit)
+*.tfstate
+*.tfstate.*
+tfplan
+*.tfplan
+terraform.tfvars
+*.auto.tfvars
+.terraform/
+*.pem
+*.key
